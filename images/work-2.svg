@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+<rect width="800" height="600" fill="#3A5BFF"/>
+<circle cx="90" cy="90" r="120" fill="#FFFFFF" opacity="0.08"/>
+<circle cx="720" cy="520" r="160" fill="#FFFFFF" opacity="0.08"/>
+<rect x="130" y="80" width="540" height="400" rx="18" fill="#FFFFFF"/>
+<rect x="130" y="80" width="540" height="48" rx="18" fill="#E6ECF8"/>
+<rect x="130" y="110" width="540" height="18" fill="#E6ECF8"/>
+<circle cx="162" cy="104" r="8" fill="#FF7A59"/>
+<circle cx="188" cy="104" r="8" fill="#FFD23F"/>
+<circle cx="214" cy="104" r="8" fill="#2EC4A6"/>
+<rect x="250" y="94" width="260" height="20" rx="10" fill="#FFFFFF"/>
+<rect x="170" y="156" width="220" height="30" rx="8" fill="#1B2340"/>
+<rect x="170" y="200" width="180" height="14" rx="7" fill="#E6ECF8"/>
+<rect x="170" y="224" width="200" height="14" rx="7" fill="#E6ECF8"/>
+<rect x="170" y="258" width="110" height="36" rx="18" fill="#3A5BFF"/>
+<rect x="420" y="150" width="210" height="150" rx="12" fill="#FFD23F"/>
+<circle cx="490" cy="210" r="28" fill="#FFFFFF" opacity="0.7"/>
+<path d="M430 290 L500 236 L560 280 L600 252 L630 290 Z" fill="#2EC4A6"/>
+<rect x="170" y="330" width="140" height="110" rx="12" fill="#E6ECF8"/>
+<rect x="330" y="330" width="140" height="110" rx="12" fill="#E6ECF8"/>
+<rect x="490" y="330" width="140" height="110" rx="12" fill="#E6ECF8"/>
+<g font-family="Tahoma, 'Leelawadee UI', 'Noto Sans Thai', sans-serif" font-size="22">
+  <rect x="24" y="536" rx="18" ry="18" width="403" height="40" fill="#FFFFFF" opacity="0.92"/>
+  <text x="42" y="563" fill="#1B2340">รูปตัวอย่าง · แทนที่ด้วยรูปของคุณ</text>
+</g>
+</svg>

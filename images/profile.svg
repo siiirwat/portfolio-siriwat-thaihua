@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" width="400" height="500">
+<rect width="400" height="500" fill="#E6ECF8"/>
+<circle cx="200" cy="215" r="135" fill="#FFD23F"/>
+<circle cx="318" cy="92" r="16" fill="#2EC4A6"/>
+<circle cx="78" cy="330" r="10" fill="#3A5BFF"/>
+<path d="M70 500 C78 395 130 352 200 352 C270 352 322 395 330 500 Z" fill="#3A5BFF"/>
+<path d="M175 352 L200 392 L225 352 Z" fill="#FFFFFF"/>
+<rect x="182" y="300" width="36" height="58" rx="14" fill="#F2C29B"/>
+<path d="M128 230 C122 150 166 118 204 118 C246 118 284 150 276 236 C278 268 268 290 258 300 L146 300 C134 288 126 262 128 230 Z" fill="#1B2340"/>
+<ellipse cx="202" cy="238" rx="58" ry="66" fill="#F7CFAA"/>
+<path d="M142 214 C150 166 196 150 236 164 C254 172 264 190 262 214 C236 196 196 190 142 214 Z" fill="#1B2340"/>
+<circle cx="182" cy="244" r="6" fill="#1B2340"/>
+<circle cx="222" cy="244" r="6" fill="#1B2340"/>
+<path d="M186 272 Q202 286 218 272" stroke="#1B2340" stroke-width="5" fill="none" stroke-linecap="round"/>
+<circle cx="168" cy="264" r="9" fill="#FF8FB1" opacity="0.55"/>
+<circle cx="236" cy="264" r="9" fill="#FF8FB1" opacity="0.55"/>
+<g font-family="Tahoma, 'Leelawadee UI', 'Noto Sans Thai', sans-serif" font-size="18">
+  <rect x="96" y="446" rx="16" width="208" height="34" fill="#FFFFFF" opacity="0.92"/>
+  <text x="200" y="469" text-anchor="middle" fill="#1B2340">ใส่รูปโปรไฟล์ของคุณ</text>
+</g>
+</svg>
