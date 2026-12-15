@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="th" data-palette="blue">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>พิม | พอร์ตโฟลิโอ</title>
+  <meta name="description" content="พอร์ตโฟลิโอของพิมพ์ชนก รักเรียน นักเรียนชั้น ม.5">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎨</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anuphan:wght@400;500;600&family=Mitr:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+
+<body>
+
+  <header class="site-header">
+    <nav class="nav container" aria-label="เมนูหลัก">
+      <a href="#home" class="logo">พิม<span class="logo-dot">.</span></a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">เกี่ยวกับฉัน</a></li>
+        <li><a href="#skills">ทักษะ</a></li>
+        <li><a href="#works">ผลงาน</a></li>
+        <li><a href="#journey">เส้นทาง</a></li>
+        <li><a href="#contact">ติดต่อ</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="เปลี่ยนเป็นโหมดมืด">🌙</button>
+        <button class="icon-btn menu-btn" id="menuToggle" type="button" aria-label="เปิดเมนู" aria-expanded="false" aria-controls="navLinks">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+
+    <section class="hero container" id="home">
+      <div class="hero-text">
+        <p class="hero-hello">สวัสดีค่ะ 👋 ฉันชื่อ</p>
+        <h1 class="hero-name">พิมพ์ชนก<br>รักเรียน</h1>
+        <p class="hero-role">
+          ฉันเป็น <span class="typing" id="typing"
+            data-words="นักออกแบบมือใหม่, โปรแกรมเมอร์ตัวน้อย, นักวาดภาพสีน้ำ, จิตอาสาประจำห้อง"></span><span class="cursor" aria-hidden="true">|</span>
+        </p>
+        <p class="hero-intro">
+          นักเรียนชั้น ม.5 ที่ชอบวาดรูป เขียนโค้ด และทำโปรเจกต์ที่ช่วยให้โรงเรียนน่าอยู่ขึ้น
+        </p>
+        <div class="hero-buttons">
+          <a href="#works" class="btn btn-primary">ดูผลงานของฉัน</a>
+          <a href="#contact" class="btn btn-outline">ติดต่อฉัน</a>
+        </div>
+      </div>
+      <div class="hero-photo">
+        <figure class="polaroid">
+          <span class="tape" aria-hidden="true"></span>
+          <div class="img-frame">
+            <img src="images/profile.svg" data-drive="" alt="รูปโปรไฟล์ของพิม">
+          </div>
+          <figcaption>พิม ม.5/1 ✨</figcaption>
+        </figure>
+        <span class="sticker sticker-1" aria-hidden="true">🎨</span>
+        <span class="sticker sticker-2" aria-hidden="true">💻</span>
+        <span class="sticker sticker-3" aria-hidden="true">⭐</span>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container">
+        <h2 class="section-title">เกี่ยวกับฉัน</h2>
+        <div class="about-grid">
+          <div class="about-text">
+            <p>
+              ตอนนี้ฉันเรียนอยู่ชั้นมัธยมศึกษาปีที่ 5 แผนการเรียนวิทยาศาสตร์–คณิตศาสตร์
+              ฉันชอบเปลี่ยนไอเดียเล็ก ๆ ให้กลายเป็นของที่จับต้องได้ ไม่ว่าจะเป็นโปสเตอร์
+              เว็บไซต์ หรือหุ่นยนต์ตัวจิ๋ว
+            </p>
+            <p>
+              เวลาว่างฉันชอบวาดภาพสีน้ำและอ่านการ์ตูน เป้าหมายของฉันคือการเป็นนักออกแบบ
+              UX/UI ที่สร้างแอปซึ่งใช้งานง่ายสำหรับทุกคน
+            </p>
+          </div>
+          <ul class="facts">
+            <li>
+              <span class="fact-icon" aria-hidden="true">🏫</span>
+              <div><strong>โรงเรียน</strong><span>โรงเรียนตัวอย่างวิทยาคม</span></div>
+            </li>
+            <li>
+              <span class="fact-icon" aria-hidden="true">📚</span>
+              <div><strong>ระดับชั้น</strong><span>ม.5 วิทย์–คณิต</span></div>
+            </li>
+            <li>
+              <span class="fact-icon" aria-hidden="true">🎯</span>
+              <div><strong>ความฝัน</strong><span>นักออกแบบ UX/UI</span></div>
+            </li>
+            <li>
+              <span class="fact-icon" aria-hidden="true">💛</span>
+              <div><strong>งานอดิเรก</strong><span>วาดภาพสีน้ำ อ่านการ์ตูน</span></div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="skills">
+      <div class="container">
+        <h2 class="section-title">ทักษะของฉัน</h2>
+        <p class="section-lead">ตัวเลขคือความมั่นใจของฉันตอนนี้ และจะเพิ่มขึ้นเรื่อย ๆ</p>
+        <div class="skills-grid">
+          <div class="skill" data-level="85">
+            <div class="skill-head"><span>HTML และ CSS</span><span class="skill-num"></span></div>
+            <div class="skill-bar"><span class="skill-fill"></span></div>
+          </div>
+          <div class="skill" data-level="60">
+            <div class="skill-head"><span>JavaScript</span><span class="skill-num"></span></div>
+            <div class="skill-bar"><span class="skill-fill"></span></div>
+          </div>
+          <div class="skill" data-level="90">
+            <div class="skill-head"><span>ออกแบบกราฟิกด้วย Canva</span><span class="skill-num"></span></div>
+            <div class="skill-bar"><span class="skill-fill"></span></div>
+          </div>
+          <div class="skill" data-level="70">
+            <div class="skill-head"><span>Scratch และ Python</span><span class="skill-num"></span></div>
+            <div class="skill-bar"><span class="skill-fill"></span></div>
+          </div>
+          <div class="skill" data-level="75">
+            <div class="skill-head"><span>ภาษาอังกฤษ</span><span class="skill-num"></span></div>
+            <div class="skill-bar"><span class="skill-fill"></span></div>
+          </div>
+          <div class="skill" data-level="80">
+            <div class="skill-head"><span>การนำเสนอ</span><span class="skill-num"></span></div>
+            <div class="skill-bar"><span class="skill-fill"></span></div>
+          </div>
+        </div>
+        <h3 class="sub-title">ทักษะอื่น ๆ</h3>
+        <ul class="chips">
+          <li>ทำงานเป็นทีม</li>
+          <li>คิดสร้างสรรค์</li>
+          <li>แก้ปัญหาเก่ง</li>
+          <li>ตรงต่อเวลา</li>
+          <li>รับฟังผู้อื่น</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="works">
+      <div class="container">
+        <h2 class="section-title">ผลงาน</h2>
+        <p class="section-lead">กดที่รูปเพื่อดูภาพขนาดใหญ่ หรือเลือกหมวดเพื่อกรองผลงาน</p>
+        <div class="filters" role="group" aria-label="กรองผลงานตามหมวด">
+          <button class="filter-btn active" type="button" data-filter="all" aria-pressed="true">ทั้งหมด</button>
+          <button class="filter-btn" type="button" data-filter="art" aria-pressed="false">ศิลปะ</button>
+          <button class="filter-btn" type="button" data-filter="tech" aria-pressed="false">เทคโนโลยี</button>
+          <button class="filter-btn" type="button" data-filter="activity" aria-pressed="false">กิจกรรม</button>
+        </div>
+        <div class="works-grid">
+
+          <article class="work-card" data-category="art">
+            <button class="work-image img-frame" type="button" aria-label="ดูรูปใหญ่">
+              <img src="images/work-1.svg" data-drive="" alt="โปสเตอร์รณรงค์แยกขยะ" loading="lazy">
+            </button>
+            <div class="work-body">
+              <span class="work-tag">ศิลปะ</span>
+              <h3>โปสเตอร์ “แยกขยะ ง่ายนิดเดียว”</h3>
+              <p>ออกแบบด้วย Canva ติดที่โรงอาหาร ช่วยให้เพื่อน ๆ แยกขยะถูกถังมากขึ้น</p>
+            </div>
+          </article>
+
+          <article class="work-card" data-category="tech">
+            <button class="work-image img-frame" type="button" aria-label="ดูรูปใหญ่">
+              <img src="images/work-2.svg" data-drive="" alt="หน้าเว็บไซต์ของดีบ้านเรา" loading="lazy">
+            </button>
+            <div class="work-body">
+              <span class="work-tag">เทคโนโลยี</span>
+              <h3>เว็บไซต์ “ของดีบ้านเรา”</h3>
+              <p>เว็บแนะนำสินค้าชุมชน เขียนด้วย HTML, CSS และ JavaScript ร่วมกับเพื่อนอีก 2 คน</p>
+            </div>
+          </article>
+
+          <article class="work-card" data-category="tech">
+            <button class="work-image img-frame" type="button" aria-label="ดูรูปใหญ่">
+              <img src="images/work-3.svg" data-drive="" alt="หุ่นยนต์รดน้ำต้นไม้" loading="lazy">
+            </button>
+            <div class="work-body">
+              <span class="work-tag">เทคโนโลยี</span>
+              <h3>หุ่นยนต์รดน้ำต้นไม้</h3>
+              <p>ใช้บอร์ด micro:bit วัดความชื้นในดิน แล้วเปิดปั๊มรดน้ำให้อัตโนมัติ</p>
+            </div>
+          </article>
+
+          <article class="work-card" data-category="activity">
+            <button class="work-image img-frame" type="button" aria-label="ดูรูปใหญ่">
+              <img src="images/work-4.svg" data-drive="" alt="กิจกรรมจิตอาสาเก็บขยะชายหาด" loading="lazy">
+            </button>
+            <div class="work-body">
+              <span class="work-tag">กิจกรรม</span>
+              <h3>จิตอาสาเก็บขยะชายหาด</h3>
+              <p>ไปกับชมรมสิ่งแวดล้อม เก็บขยะได้กว่า 40 กิโลกรัมภายในวันเดียว</p>
+            </div>
+          </article>
+
+          <article class="work-card" data-category="art">
+            <button class="work-image img-frame" type="button" aria-label="ดูรูปใหญ่">
+              <img src="images/work-5.svg" data-drive="" alt="ภาพวาดสีน้ำทะเลยามเช้า" loading="lazy">
+            </button>
+            <div class="work-body">
+              <span class="work-tag">ศิลปะ</span>
+              <h3>ภาพสีน้ำ “ทะเลยามเช้า”</h3>
+              <p>ได้รับคัดเลือกให้จัดแสดงในนิทรรศการศิลปะประจำปีของโรงเรียน</p>
+            </div>
+          </article>
+
+          <article class="work-card" data-category="activity">
+            <button class="work-image img-frame" type="button" aria-label="ดูรูปใหญ่">
+              <img src="images/work-6.svg" data-drive="" alt="ค่ายวิทยาศาสตร์ภาคฤดูร้อน" loading="lazy">
+            </button>
+            <div class="work-body">
+              <span class="work-tag">กิจกรรม</span>
+              <h3>ค่ายวิทยาศาสตร์ภาคฤดูร้อน</h3>
+              <p>ทดลองสร้างจรวดขวดน้ำ แล้วนำเสนอผลการทดลองต่อหน้าเพื่อนทั้งค่าย</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="journey">
+      <div class="container">
+        <h2 class="section-title">เส้นทางของฉัน</h2>
+        <p class="section-lead">รางวัลและกิจกรรมสำคัญ เรียงจากล่าสุด</p>
+        <ol class="timeline">
+          <li class="timeline-item">
+            <span class="timeline-year">2569</span>
+            <div class="timeline-content">
+              <h3>รองชนะเลิศอันดับ 1 ประกวดสร้างเว็บไซต์</h3>
+              <p>ระดับจังหวัด กับเว็บไซต์ “ของดีบ้านเรา” ที่ทำร่วมกับเพื่อนในห้อง</p>
+            </div>
+          </li>
+          <li class="timeline-item">
+            <span class="timeline-year">2568</span>
+            <div class="timeline-content">
+              <h3>ประธานชมรมศิลปะ</h3>
+              <p>จัดนิทรรศการภาพวาดของสมาชิก และสอนน้อง ม.1 ใช้สีน้ำทุกวันพุธ</p>
+            </div>
+          </li>
+          <li class="timeline-item">
+            <span class="timeline-year">2567</span>
+            <div class="timeline-content">
+              <h3>เริ่มเรียนเขียนโปรแกรม</h3>
+              <p>เริ่มจาก Scratch แล้วต่อด้วย HTML จนทำเว็บไซต์แรกของตัวเองได้สำเร็จ</p>
+            </div>
+          </li>
+          <li class="timeline-item">
+            <span class="timeline-year">2566</span>
+            <div class="timeline-content">
+              <h3>เกียรติบัตรจิตอาสาดีเด่น</h3>
+              <p>ช่วยงานห้องสมุดโรงเรียนตลอดปีการศึกษา</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact">
+      <div class="container contact-inner">
+        <h2 class="section-title">มาคุยกันนะ</h2>
+        <p class="section-lead">สนใจทำโปรเจกต์ด้วยกัน หรืออยากชวนไปแข่งขัน ส่งข้อความมาได้เลย</p>
+        <div class="contact-email">
+          <a href="mailto:pim.student@example.com" id="emailLink">pim.student@example.com</a>
+          <button class="btn btn-outline btn-small" id="copyEmail" type="button">คัดลอกอีเมล</button>
+        </div>
+        <ul class="socials">
+          <li><a href="https://www.facebook.com/" target="_blank" rel="noopener">Facebook</a></li>
+          <li><a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="https://github.com/" target="_blank" rel="noopener">GitHub</a></li>
+        </ul>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> พิมพ์ชนก รักเรียน</p>
+      <p>ทำด้วย HTML, CSS และ JavaScript</p>
+    </div>
+  </footer>
+
+  <a href="#home" class="back-to-top" id="backToTop" aria-label="กลับขึ้นด้านบน">↑</a>
+
+  <dialog class="lightbox" id="lightbox" aria-label="ดูรูปขนาดใหญ่">
+    <button class="lightbox-close" id="lightboxClose" type="button" aria-label="ปิด">×</button>
+    <img src="" alt="" id="lightboxImg">
+    <p class="lightbox-caption" id="lightboxCaption"></p>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+</body>
+</html>
